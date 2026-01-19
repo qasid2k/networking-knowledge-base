@@ -55,4 +55,5 @@ The summary route is **192.168.0.0/22**.
 | **Goal** | Segmentation, Security | Efficiency, Route Reduction |
 
 ---
-*Note: Due to system limitations, the comparison visual could not be generated at this time, but the table above summarizes the key differences.*
+
+
